@@ -175,6 +175,7 @@ Welcome to the ultimate curated list of **Cybersecurity Tools**, organized by ca
 |------|-------------|------|
 | **Maltego** | Link analysis & data mining | https://www.maltego.com/ |
 | **Spiderfoot** | OSINT automation tool | https://www.spiderfoot.net/ |
+| **UserSearch** | Professional username, email and phone research across public and premium data. Limited no-account username searches; approved professional account (18+) for full access; premium data paid. | https://usersearch.com/ |
 | **Shodan** | Search engine for internet-connected devices | https://www.shodan.io/ |
 
 ---
